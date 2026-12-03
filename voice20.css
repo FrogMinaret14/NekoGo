@@ -1,0 +1,1 @@
+.voice-panel{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}.voice-panel [hidden]{display:none!important}.voice-panel audio,.bubble audio{width:100%;max-width:320px;height:44px}.voice-panel span{color:#bcdcff}.bubble audio{display:block;margin:6px 0}.voice-panel button{min-height:44px}
